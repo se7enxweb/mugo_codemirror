@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/mugo_codemirror",
     "description": "eZ Publish extension based solution to allow editing HTML code within content objects with specially designed codemirror content editor.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -11,9 +11,10 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "mugo_codemirror",
         "ezpublish-legacy-extension-name": "mugo_codemirror"
     }
 }
