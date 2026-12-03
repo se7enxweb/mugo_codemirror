@@ -10,3 +10,5 @@ The datatype is extending the eztext datatype. There are two differences:
 "CodeMirror is a versatile text editor implemented in JavaScript for the browser. It is specialized for editing code, and comes with a number of language modes and addons that implement more advanced editing functionality."
 
 Currently, the extension only allows to edit HTML, CSS and Javascript code.
+
+**Official status:** Officially Approved for Exponential 6.

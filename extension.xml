@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="mugo_codemirror">
+    <metadata>
+        <name>mugo_codemirror</name>
+        <version>1.0.2</version>
+        <status>approved</status>
+        <copyright>Copyright (C) mugoweb; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/mugo_codemirror</info_url>
+    </metadata>
+</extension>

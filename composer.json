@@ -14,6 +14,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "mugo_codemirror",
         "ezpublish-legacy-extension-name": "mugo_codemirror"
     }
